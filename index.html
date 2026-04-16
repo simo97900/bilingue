@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pro Immigration Canada | Redirecting...</title>
+  <meta name="description" content="Pro Immigration Canada — Experts en immigration canadienne. Redirecting to French version.">
+  <link rel="canonical" href="https://proimmigration.ca/fr/">
+  <link rel="alternate" hreflang="fr" href="https://proimmigration.ca/fr/">
+  <link rel="alternate" hreflang="en" href="https://proimmigration.ca/en/">
+  <link rel="alternate" hreflang="x-default" href="https://proimmigration.ca/fr/">
+  <meta http-equiv="refresh" content="0; url=fr/index.html">
+  <script>
+    // Detect browser language and redirect accordingly
+    (function() {
+      var lang = (navigator.language || navigator.userLanguage || 'fr').toLowerCase();
+      if (lang.startsWith('en')) {
+        window.location.replace('en/index.html');
+      } else {
+        window.location.replace('fr/index.html');
+      }
+    })();
+  </script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: #0d2b4e;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+      gap: 1.5rem;
+      padding: 2rem;
+    }
+    .logo { font-size: 3rem; }
+    h1 { font-size: 1.5rem; font-weight: 700; }
+    p { color: rgba(255,255,255,0.7); font-size: 0.95rem; }
+    .links { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; margin-top: 0.5rem; }
+    .links a {
+      display: inline-block;
+      padding: 0.75rem 2rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: opacity 0.2s;
+    }
+    .links a:hover { opacity: 0.85; }
+    .fr { background: #c8102e; color: #fff; text-decoration: none; }
+    .en { background: rgba(255,255,255,0.15); color: #fff; text-decoration: none; border: 1px solid rgba(255,255,255,0.3); }
+    .spinner {
+      width: 32px; height: 32px;
+      border: 3px solid rgba(255,255,255,0.2);
+      border-top-color: #f0b429;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
+</head>
+<body>
+  <div class="logo">🍁</div>
+  <h1>Pro Immigration Canada</h1>
+  <div class="spinner"></div>
+  <p>Redirecting you automatically... / Redirection automatique en cours...</p>
+  <div class="links">
+    <a href="fr/index.html" class="fr">🇫🇷 Version Française</a>
+    <a href="en/index.html" class="en">🇬🇧 English Version</a>
+  </div>
+</body>
+</html>
